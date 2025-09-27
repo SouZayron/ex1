@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+<title>Zayron — Perfil Glassmorphism</title>
+<style>
+  :root {
+    --bg1: #0f2027;
+    --bg2: #203a43;
+    --bg3: #2c5364;
+    --glass-bg: rgba(255,255,255,0.08);
+    --glass-border: rgba(255,255,255,0.25);
+    --accent: #9bd3c7;
+    --text: #f2f2f2;
+    --muted: #c5c5c5;
+  }
+
+  body {
+    margin: 0;
+    height: 100vh;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, var(--bg1), var(--bg2), var(--bg3));
+    font-family: "Inter", Arial, sans-serif;
+    color: var(--text);
+  }
+
+  .card {
+    width: 1000px;
+    max-width: 95vw;
+    height: 640px;
+    display: flex;
+    border-radius: 20px;
+    background: var(--glass-bg);
+    border: 1px solid var(--glass-border);
+    backdrop-filter: blur(16px) saturate(140%);
+    -webkit-backdrop-filter: blur(16px) saturate(140%);
+    box-shadow: 0 8px 32px rgba(0,0,0,0.5);
+    overflow: hidden;
+    position: relative;
+  }
+
+  /* Coluna esquerda */
+  .left {
+    width: 50%;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 20px;
+    justify-content: center;
+  }
+
+  .avatar {
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 5px solid var(--accent);
+    box-shadow: 0 4px 18px rgba(0,0,0,0.4);
+  }
+
+  .avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .name {
+    font-size: 24px;
+    font-weight: 700;
+  }
+
+  .meta {
+    font-size: 14px;
+    color: var(--muted);
+  }
+
+  .bio {
+    font-size: 14px;
+    line-height: 1.5;
+    color: var(--muted);
+    max-width: 360px;
+  }
+
+  /* Coluna direita */
+  .right {
+    width: 50%;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    overflow: hidden;
+  }
+
+  .block {
+    flex: 1;
+    padding: 20px;
+    border-radius: 16px;
+    background: var(--glass-bg);
+    border: 1px solid var(--glass-border);
+    backdrop-filter: blur(12px) saturate(160%);
+    -webkit-backdrop-filter: blur(12px) saturate(160%);
+    box-shadow: inset 0 0 20px rgba(255,255,255,0.04);
+    overflow-y: auto;
+  }
+
+  .block h3 {
+    margin: 0 0 10px 0;
+    font-size: 18px;
+    color: var(--accent);
+  }
+
+  .block ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    font-size: 14px;
+    color: var(--muted);
+  }
+
+  .block ul li {
+    margin-bottom: 6px;
+  }
+
+  /* Scroll invisível nos blocos */
+  .block::-webkit-scrollbar { display: none; }
+  .block { -ms-overflow-style: none; scrollbar-width: none; }
+
+  /* Rodapé */
+  .footer {
+    position: absolute;
+    bottom: 12px;
+    left: 20px;
+    right: 20px;
+    font-size: 12px;
+    color: var(--muted);
+    text-align: center;
+  }
+
+</style>
+</head>
+<body>
+  <div class="card">
+    <!-- Coluna Esquerda -->
+    <div class="left">
+      <div class="avatar">
+        <img src="https://xatimg.com/image/TYcOeBC1ZY4i.png" alt="Avatar de Zayron">
+      </div>
+      <div class="name">Zayron, 30</div>
+      <div class="meta">Pronomes: ele/dele · Brasília, BR</div>
+      <div class="meta">Ocupação: MKT, CI & DSGN</div>
+      <p class="bio">
+        hey, sou o zayron — Amante de Tipografia, Marketeiro e um pé em comunicação e design.
+      </p>
+    </div>
+
+    <!-- Coluna Direita -->
+    <div class="right">
+      <div class="block">
+        <h3>💚 Likes</h3>
+        <ul>
+          <li>Música — R&B, Gospel e Eletrônica</li>
+          <li>Filmes/TV — sci-fi, ficção científica e Realitys</li>
+          <li>Hobbies — Design, Netflix & outros Rolês!</li>
+          <li>Cultura — Podcasts e Palestras</li>
+        </ul>
+      </div>
+      <div class="block">
+        <h3>🔗 Links</h3>
+        <ul>
+          <li>Xat — <a href="https://xat.com/MixHits" target="_blank">Xat.com/MixHits</a></li>
+          <li>Playlist favorita — <a href="https://open.spotify.com/playlist/37i9dQZF1E4Ex4yNOqmpIu" target="_blank">Spotify</a></li>
+          <li>Sobre mim — “Se eu falar...”</li>
+        </ul>
+      </div>
+      <div class="block">
+        <h3>👥 Amigos</h3>
+        <ul>
+          <li>Dani Lins</li>
+          <li>Morgan</li>
+          <li>Miguel</li>
+          <li>Estrela</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Rodapé -->
+    <div class="footer">
+      Perfil criado em estilo glassmorphism · Inspirado em vibes minimalistas ✨
+    </div>
+  </div>
+</body>
+</html>
